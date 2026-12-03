@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "FORGE \u2014 Keep your word. Keep your streak.",
+  "short_name": "FORGE",
+  "description": "A focused goal tracker that helps you keep every scheduled streak.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c1420",
+  "theme_color": "#10151d",
+  "icons": [
+    {
+      "src": "./assets/icons/launcher-wake.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/launcher-celebrate.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

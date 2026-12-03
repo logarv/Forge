@@ -1,0 +1,13 @@
+{
+  "json_configs_valid": 3,
+  "android_xml_files_parsed": 7,
+  "java_sources": 10,
+  "android_resource_refs_checked": 11,
+  "missing_android_resource_refs": [],
+  "web_build": "passed",
+  "android_asset_sync": "passed",
+  "interactive_smoke": "Headless Chromium: create session with goal, add/remove goal row, navigate all sections; passed",
+  "mobile_responsive_smoke": "320px and 360px widths: no horizontal overflow; My World SVG aspect ratio preserved",
+  "android_gradle_sdk_build": "not run; Android SDK not present in build workspace",
+  "physical_android_test": "not run; requires built APK on a phone"
+}

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FORGE</string>
+    <string name="widget_description">FORGE live streak widget with your current or next goal and countdown.</string>
+    <string name="widget_label">FORGE · Live Streaks</string>
+</resources>

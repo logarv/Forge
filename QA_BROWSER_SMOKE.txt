@@ -1,0 +1,12 @@
+FORGE 2.2.1 browser interaction smoke test: PASSED
+
+- Session form opens.
+- Goal row can be added and removed.
+- Session with one goal submits successfully.
+- Modal closes and created session appears in Sessions.
+- Today, Sessions, My World, Calendar and Settings all render.
+- No uncaught JavaScript exceptions during the tested flow.
+- Mobile widths 390px, 360px and 320px: no horizontal document overflow.
+- My World SVG maintains responsive aspect ratio (~1.61) on mobile.
+
+Tested in headless Chromium using the actual web bundle. Android APK compilation and physical-device validation remain pending.
